@@ -1,0 +1,123 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+*{
+    font-family: "Winky Sans", sans-serif;
+    list-style: none;
+    padding: 0;
+    box-sizing: border-box;
+    font-optical-sizing: auto;
+}
+body{
+    min-height: 100vh;
+    background: #d2d2d2d2;
+}
+aside{
+    display: flex;
+    flex-direction: column;
+}
+.sidebar-header{
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    overflow-x: hidden;
+    margin-top: 20px;
+}
+
+.sidebar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 85px;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    background: #161a2d;
+    padding: 25px 20px;
+    transition: all 500ms ease;
+}
+.sidebar:hover{
+    width: 260px;
+}
+.sidebar-header img{
+    width: 80px;
+    border-radius: 5px;
+    
+}
+.sidebar-header h2{
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #fff;
+}
+.sidebar-links h4 {
+    color: #fff;
+    font-weight: 500;
+    margin: 10px 0;
+    white-space: nowrap;
+}
+.sidebar-links li a{
+    text-decoration: none;
+    color: #dbd4d4;
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    gap: 0 20px;
+    padding: 15px 10px;
+    white-space: nowrap;
+    transition: 500ms;
+}
+.sidebar-links {
+    list-style: none;
+    margin-top: 20px;
+    height: 80%;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+.sidebar-links h4 span{
+    opacity: 0;
+}
+.sidebar-links .menu-separator{
+
+}
+.sidebar:hover .sidebar-links h4 span{
+    opacity: 1;
+}
+.sidebar-links li a:hover{
+    background: #ffffff2d;
+    color: #fff;
+    border-radius: 8px;
+}
+.user-accounts{
+    margin-top: auto;
+    padding: 12px 10px;
+    margin-left: -10px;
+}
+
+.user-accounts .user-profile{
+    color: #e5dede;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.user-profile img{
+    width: 42px;
+    height: 40px;
+    border-radius: 30%;  
+}
+.user-detail {
+    white-space: nowrap;
+    overflow: auto;
+}
+.user-profile h3{
+    font-size: 1rem;
+    font-weight: 600;
+
+}
+.user-profile span {
+    font-size: 0.775rem;
+    font-weight: 600l;
+}
